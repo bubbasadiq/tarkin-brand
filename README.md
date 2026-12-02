@@ -33,6 +33,9 @@ python3 -m http.server 8000
 
 ## Video standard
 
+The site serves two versions of each loop from `assets/video/`: `*-d.mp4` (1600x900, about 1.5 Mbps) for desktop and `*-m.mp4` (540x960 portrait crop, about 0.6 Mbps) for phones, each with a poster frame. Only the hero loads on arrival; the others load as they approach the screen and pause when out of view. Data-saver and 2G connections, and reduced-motion settings, get the poster frames only.
+
+
 12 to 20 second silent loops, 1920x1080 H.264 MP4, hero under 8 MB, graded slightly cool and dark so white type reads on top. See `design-system/README.md`, section 9.
 
 ## Open items
