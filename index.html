@@ -45,7 +45,33 @@ a{color:#F5F2EB}a:hover{color:#FFFFFF}
 @supports (animation-timeline: view()){.rv{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 30%}}
 @media (prefers-reduced-motion: reduce){.rv,.in,.dr{animation:none!important}}
 </style>
-<style>html{scroll-behavior:smooth}</style>
+<style>
+html{scroll-behavior:smooth}
+.hd{position:relative;z-index:3;max-width:1400px;margin:0 auto;padding:32px 40px 0;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.nv{display:flex;gap:36px;font-size:15px}
+.nv a{color:#F5F2EB;text-decoration:none;opacity:.88;transition:opacity .3s}.nv a:hover{opacity:1}
+.mb,.mc{display:none;width:48px;height:48px;margin-right:-12px;border:0;background:transparent;cursor:pointer;position:relative;-webkit-tap-highlight-color:transparent}
+.mb span,.mc span{position:absolute;left:12px;right:12px;height:2px;background:#F5F2EB;border-radius:2px;transition:transform .45s cubic-bezier(.22,1,.36,1)}
+.mb span:first-child{top:19px}.mb span:last-child{top:27px}
+.mc{display:block}.mc span{top:23px}.mc span:first-child{transform:rotate(45deg)}.mc span:last-child{transform:rotate(-45deg)}
+.mb:focus-visible,.mc:focus-visible{outline:2px solid #8FA4EA;outline-offset:2px;border-radius:999px}
+.mm{position:fixed;inset:0;z-index:50;background:#050608;color:#F5F2EB;display:flex;flex-direction:column;padding:24px 20px 36px;opacity:0;transition:opacity .4s cubic-bezier(.22,1,.36,1)}
+.mm[hidden]{display:none}
+.mm.open{opacity:1}
+.mm-top{display:flex;align-items:center;justify-content:space-between}
+.mm-links{flex:1;display:flex;flex-direction:column;justify-content:center;gap:6px}
+.mm-links a{color:#F5F2EB;text-decoration:none;font:800 44px/1.1 'Archivo',Arial,sans-serif;letter-spacing:-.035em;padding:6px 0;opacity:0;transform:translateY(18px);transition:opacity .6s cubic-bezier(.22,1,.36,1),transform .6s cubic-bezier(.22,1,.36,1)}
+.mm.open .mm-links a{opacity:1;transform:none}
+.mm.open .mm-links a:nth-child(2){transition-delay:.05s}.mm.open .mm-links a:nth-child(3){transition-delay:.1s}.mm.open .mm-links a:nth-child(4){transition-delay:.15s}.mm.open .mm-links a:nth-child(5){transition-delay:.2s}
+body.menu-open{overflow:hidden}
+@media (max-width:760px){
+.hd{padding:20px 20px 0}
+.nv{display:none}
+.mb{display:block}
+.hin{padding:0 20px 40px!important}
+}
+@media (prefers-reduced-motion: reduce){.mm,.mm-links a{transition:none}}
+</style>
 </head>
 <body>
 <div style="font-family:'IBM Plex Sans',Arial,sans-serif;color:#F5F2EB;background:#050608;overflow:hidden">
@@ -53,18 +79,36 @@ a{color:#F5F2EB}a:hover{color:#FFFFFF}
 <section aria-label="Tarkin" style="position:relative;height:960px;overflow:hidden;background:#050608">
 <video class="vid" src="assets/video/hero-cotton.mp4" poster="assets/video/hero-cotton-poster.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
 <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,6,8,.6) 0%,rgba(5,6,8,0) 28%,rgba(5,6,8,.2) 55%,rgba(5,6,8,.96) 100%)"></div>
-<header style="position:relative;z-index:3;max-width:1400px;margin:0 auto;padding:32px 40px 0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px">
-<img src="assets/img/tarkin-lockup-horizontal-mono-white.svg" alt="Tarkin" style="height:28px;width:auto;display:block">
-<nav aria-label="Main" style="display:flex;flex-wrap:wrap;gap:36px;font-size:15px">
-<a href="#company" style="color:#F5F2EB;text-decoration:none">Company</a>
-<a href="#capabilities" style="color:#F5F2EB;text-decoration:none">Capabilities</a>
-<a href="#markets" style="color:#F5F2EB;text-decoration:none">Markets</a>
-<a href="#origin" style="color:#F5F2EB;text-decoration:none">Origin</a>
-<a href="#contact" style="color:#F5F2EB;text-decoration:none">Contact</a>
+<header class="hd">
+<a href="#" aria-label="Tarkin home" style="display:block;line-height:0"><img src="assets/img/tarkin-lockup-horizontal-mono-white.svg" alt="Tarkin" style="height:28px;width:auto;display:block"></a>
+<nav class="nv" aria-label="Main">
+<a href="#company">Company</a>
+<a href="#capabilities">Capabilities</a>
+<a href="#markets">Markets</a>
+<a href="#origin">Origin</a>
+<a href="#contact">Contact</a>
 </nav>
+<button class="mb" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
 </header>
+<div id="menu" class="mm" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+<div class="mm-top">
+<img src="assets/img/tarkin-lockup-horizontal-mono-white.svg" alt="Tarkin" style="height:28px;width:auto;display:block">
+<button class="mc" type="button" aria-label="Close menu"><span></span><span></span></button>
+</div>
+<nav class="mm-links" aria-label="Mobile">
+<a href="#company">Company</a>
+<a href="#capabilities">Capabilities</a>
+<a href="#markets">Markets</a>
+<a href="#origin">Origin</a>
+<a href="#contact">Contact</a>
+</nav>
+<div class="mm-foot">
+<a class="btn" href="#partnerships" style="display:inline-block;background:#F5F2EB;color:#050608;text-decoration:none;font-weight:500;padding:15px 26px;border-radius:999px">Start a conversation</a>
+<a href="mailto:hello@tarkin.africa" style="display:block;margin-top:22px;color:#9EA2AE;text-decoration:none;font-size:15px">hello@tarkin.africa</a>
+</div>
+</div>
 <div style="position:absolute;z-index:2;left:0;right:0;bottom:0">
-<div style="max-width:1400px;margin:0 auto;padding:0 40px 64px">
+<div class="hin" style="max-width:1400px;margin:0 auto;padding:0 40px 64px">
 <img class="in" src="assets/img/tarkin-wordmark-white.svg" alt="tarkin" style="display:block;width:100%;height:auto;margin-bottom:48px">
 <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:40px">
 <div style="flex:1 1 560px;min-width:0">
@@ -200,6 +244,25 @@ a{color:#F5F2EB}a:hover{color:#FFFFFF}
     if (still) { v.removeAttribute('autoplay'); v.pause(); }
     else { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
   });
+
+  var mb = document.querySelector('.mb'), mm = document.getElementById('menu'), mc = mm && mm.querySelector('.mc');
+  function openMenu() {
+    mm.hidden = false; document.body.classList.add('menu-open'); mb.setAttribute('aria-expanded', 'true');
+    requestAnimationFrame(function () { requestAnimationFrame(function () { mm.classList.add('open'); }); });
+    mc.focus();
+  }
+  function closeMenu(back) {
+    mm.classList.remove('open'); document.body.classList.remove('menu-open'); mb.setAttribute('aria-expanded', 'false');
+    setTimeout(function () { mm.hidden = true; }, still ? 0 : 400);
+    if (back) mb.focus();
+  }
+  if (mb && mm) {
+    mb.addEventListener('click', openMenu);
+    mc.addEventListener('click', function () { closeMenu(true); });
+    mm.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { closeMenu(false); }); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !mm.hidden) closeMenu(true); });
+    window.matchMedia('(min-width: 761px)').addEventListener('change', function (q) { if (q.matches && !mm.hidden) closeMenu(false); });
+  }
   var el = document.getElementById('field');
   if (el && window.lottie) lottie.loadAnimation({ container: el, renderer: 'svg', loop: true, autoplay: !still, path: 'assets/lottie/tarkin-field-sway-on-indigo.json', rendererSettings: { preserveAspectRatio: 'xMidYMid slice' } });
 })();
