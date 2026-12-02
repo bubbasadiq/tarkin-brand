@@ -38,6 +38,5 @@ python3 -m http.server 8000
 
 ## Open items
 
-- Contact links use `[EMAIL]` placeholders. Add the real addresses in `website/index.html`.
 - Print pieces carry `[NAME]`, `[PHONE]`, `[ADDRESS]` and fibre-spec placeholders. Publish only measured values.
 - Stock footage licences: keep the source and licence of each clip in `video/source/` with the files.
