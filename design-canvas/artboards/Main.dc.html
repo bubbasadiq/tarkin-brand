@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tarkin homepage</title>
+<script src="./support.js"></script>
+<script src="/_blob/25f4a5a506dfc3f8844bb5ae9a2dcbdf"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F5F2EB}
+a{color:#1E3888}a:hover{color:#152A6B}
+@keyframes float{0%,100%{transform:translate3d(0,0,var(--z,0px))}50%{transform:translate3d(0,-14px,var(--z,0px))}}
+@keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes rise{from{opacity:0;transform:translateY(48px)}to{opacity:1;transform:none}}
+@keyframes intro{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes drift{from{transform:scale(1.04) translateX(0)}to{transform:scale(1.12) translateX(-2%)}}
+.in{animation:intro 1s cubic-bezier(.22,1,.36,1) both}
+.fl{animation:float 6s ease-in-out infinite}
+.dr{animation:drift 24s ease-in-out infinite alternate}
+.lift{transition:transform .5s cubic-bezier(.22,1,.36,1),box-shadow .5s}
+.lift:hover{transform:perspective(900px) rotateX(4deg) rotateY(-4deg) translateY(-8px);box-shadow:0 40px 80px -40px rgba(10,14,26,.4)}
+.btn{transition:transform .3s cubic-bezier(.22,1,.36,1)}.btn:hover{transform:translateY(-2px)}
+.vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.eb{font:500 12px/16px 'IBM Plex Mono',monospace;letter-spacing:.1em}
+@supports (animation-timeline: view()){.rv{animation:rise linear both;animation-timeline:view();animation-range:entry 5% cover 28%}}
+@media (prefers-reduced-motion: reduce){.fl,.tk,.rv,.in,.dr{animation:none!important}}
+</style>
+</helmet>
+<div style="font-family:'IBM Plex Sans',Arial,sans-serif;color:#0A0E1A;background:#F5F2EB;overflow:hidden">
+
+<section aria-label="Tarkin" style="position:relative;height:920px;background:#0A0E1A;color:#F5F2EB;overflow:hidden">
+<sc-if value="{{ hasHero }}" hint-placeholder-val="{{ false }}"><video class="vid" src="{{ heroVideo }}" ref="{{ rHeroV }}" autoPlay="{{ true }}" muted="{{ true }}" loop="{{ true }}" playsInline="{{ true }}" preload="auto" aria-hidden="true"></video></sc-if>
+<sc-if value="{{ noHero }}" hint-placeholder-val="{{ true }}">
+<div class="dr" style="position:absolute;inset:0;background:#0A0E1A url(/_blob/81fc2e5a9abd53ac2f719b93baaebc59) right center/cover no-repeat"></div>
+<div ref="{{ rHeroPh }}" aria-hidden="true" style="position:absolute;inset:0;opacity:.9"></div>
+<div style="position:absolute;right:32px;top:120px;max-width:300px;padding:14px 18px;border-radius:16px;border:1.5px dashed rgba(185,198,242,.5);font:500 11px/1.6 'IBM Plex Mono',monospace;letter-spacing:.08em;color:#B9C6F2">VIDEO SLOT / HERO<br>Vast cotton fields, close-ups of plants and fibre, harvesting, processing at scale. Slow cinematic camera.</div>
+</sc-if>
+<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,14,26,.55) 0%,rgba(10,14,26,.05) 35%,rgba(10,14,26,.3) 60%,rgba(10,14,26,.92) 100%)"></div>
+<header style="position:relative;z-index:3;max-width:1360px;margin:0 auto;padding:24px 24px 0">
+<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:12px 14px 12px 24px;border-radius:999px;background:rgba(10,14,26,.35);backdrop-filter:blur(14px)">
+<img src="/_blob/19225810f80e595c855588d083735c47" alt="Tarkin" style="height:30px;width:auto;display:block">
+<nav aria-label="Main" style="display:flex;flex-wrap:wrap;gap:26px;font-size:15px;font-weight:500">
+<a href="#company" style="color:#F5F2EB;text-decoration:none">Company</a>
+<a href="#capabilities" style="color:#F5F2EB;text-decoration:none">Capabilities</a>
+<a href="#markets" style="color:#F5F2EB;text-decoration:none">Markets</a>
+<a href="#origin" style="color:#F5F2EB;text-decoration:none">Origin</a>
+<a href="#partnerships" style="color:#F5F2EB;text-decoration:none">Partnerships</a>
+</nav>
+<a class="btn" href="#contact" style="background:#F5F2EB;color:#0A0E1A;text-decoration:none;font-weight:600;font-size:15px;padding:12px 22px;border-radius:999px">Start a conversation</a>
+</div>
+</header>
+<div style="position:absolute;z-index:2;left:0;right:0;bottom:0">
+<div style="max-width:1360px;margin:0 auto;padding:0 32px 64px">
+<img class="in" src="/_blob/e98e36eace4c374c20148df62281774c" alt="tarkin" style="display:block;width:min(720px,88%);height:auto">
+<h1 class="in" style="animation-delay:.1s;margin:32px 0 0;font:800 clamp(34px,4vw,56px)/1.02 'Archivo',Arial,sans-serif;letter-spacing:-.025em;max-width:820px">Advancing materials. Building industry.</h1>
+<p class="in" style="animation-delay:.2s;margin:20px 0 0;font-size:19px;line-height:1.6;max-width:640px;color:#DCE2F3">An industrial materials and manufacturing company, building an integrated cotton-to-materials platform that connects agricultural supply, fibre processing, textile production and advanced manufacturing.</p>
+<div class="in" style="animation-delay:.3s;margin-top:32px;display:flex;flex-wrap:wrap;gap:14px">
+<a class="btn" href="#company" style="background:#1E3888;color:#FFFFFF;text-decoration:none;font-weight:600;padding:16px 26px;border-radius:999px">Our company</a>
+<a class="btn" href="#capabilities" style="background:rgba(245,242,235,.14);backdrop-filter:blur(10px);color:#F5F2EB;text-decoration:none;font-weight:600;padding:16px 26px;border-radius:999px">Our capabilities</a>
+</div>
+</div>
+</div>
+</section>
+
+<div aria-hidden="true" style="padding:52px 0;overflow:hidden;white-space:nowrap">
+<div class="tk" style="display:inline-flex;gap:48px;padding-right:48px;animation:ticker 34s linear infinite;font:800 clamp(48px,6vw,88px)/1 'Archivo',Arial,sans-serif;letter-spacing:-.03em;color:#1E3888">
+<span>Agriculture</span><span style="color:#C7922E">◆</span><span>Materials</span><span style="color:#C7922E">◆</span><span>Manufacturing</span><span style="color:#C7922E">◆</span><span style="color:#B9C6F2">From fibre to finished materials</span><span style="color:#C7922E">◆</span>
+<span>Agriculture</span><span style="color:#C7922E">◆</span><span>Materials</span><span style="color:#C7922E">◆</span><span>Manufacturing</span><span style="color:#C7922E">◆</span><span style="color:#B9C6F2">From fibre to finished materials</span><span style="color:#C7922E">◆</span>
+</div>
+</div>
+
+<section id="company" style="max-width:1280px;margin:0 auto;padding:24px 24px 120px">
+<div class="rv" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:32px">
+<div style="max-width:720px">
+<h2 style="margin:0;font:800 clamp(44px,5.6vw,80px)/0.98 'Archivo',Arial,sans-serif;letter-spacing:-.03em">Materials are the foundation of industry.</h2>
+</div>
+<div style="max-width:440px;font-size:18px;line-height:1.6;color:#5F5A50">
+<p style="margin:0 0 14px">From natural fibres to engineered materials, Tarkin is focused on developing and producing the materials that industrial, commercial and consumer markets depend on.</p>
+
+</div>
+</div>
+</section>
+
+<section id="capabilities" style="max-width:1280px;margin:0 auto;padding:0 24px 120px">
+<div class="rv" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:28px">
+<div>
+<h2 style="margin:0;font:800 clamp(40px,5vw,64px)/1 'Archivo',Arial,sans-serif;letter-spacing:-.025em">From fibre to finished materials.</h2>
+</div>
+</div>
+<div class="rv" ref="{{ rStages }}" aria-hidden="true" style="margin:48px 0 28px;width:100%;height:64px"></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px">
+<div class="rv lift" style="background:#FFFFFF;border-radius:32px;padding:32px;display:flex;flex-direction:column;gap:14px">
+<div ref="{{ rBoll }}" aria-hidden="true" style="width:120px;height:120px;margin:-8px 0 0 -10px"></div>
+<h3 style="margin:0;font:800 26px/1.1 'Archivo',Arial,sans-serif;letter-spacing:-.01em">Agricultural supply</h3>
+<p style="margin:0;font-size:15px;line-height:1.6;color:#5F5A50">Cotton sourcing, cultivation partnerships and the supply systems that make volume and quality dependable.</p>
+</div>
+<div class="rv lift" style="background:#DCE2F3;border-radius:32px;padding:32px;display:flex;flex-direction:column;gap:14px">
+<div style="height:112px;display:flex;align-items:center"><div ref="{{ rLine }}" aria-hidden="true" style="width:100%;height:40px"></div></div>
+<h3 style="margin:0;font:800 26px/1.1 'Archivo',Arial,sans-serif;letter-spacing:-.01em">Fibre processing</h3>
+<p style="margin:0;font-size:15px;line-height:1.6;color:#3A3F55">Ginning, grading and fibre preparation that turn a variable crop into consistent industrial fibre.</p>
+</div>
+<div class="rv lift" style="background:#FFFFFF;border-radius:32px;padding:32px;display:flex;flex-direction:column;gap:14px">
+<img src="/_blob/49dc3a54f0bfe4947c8d351fd1b699a3" alt="" aria-hidden="true" style="height:84px;width:auto;align-self:flex-start;margin:14px 0">
+<h3 style="margin:0;font:800 26px/1.1 'Archivo',Arial,sans-serif;letter-spacing:-.01em">Textile manufacturing</h3>
+<p style="margin:0;font-size:15px;line-height:1.6;color:#5F5A50">Spinning and yarn production, weaving, knitting and textile finishing.</p>
+</div>
+<div class="rv lift" style="background:#1E3888;color:#FFFFFF;border-radius:32px;padding:32px;display:flex;flex-direction:column;gap:14px">
+<div ref="{{ rMark }}" aria-hidden="true" style="width:120px;height:110px;margin:4px 0 0"></div>
+<h3 style="margin:0;font:800 26px/1.1 'Archivo',Arial,sans-serif;letter-spacing:-.01em">Advanced materials</h3>
+<p style="margin:0;font-size:15px;line-height:1.6;color:#DCE2F3">Technical textiles, specialised fabrics and engineered material applications.</p>
+</div>
+</div>
+</section>
+
+<section aria-label="Materials" style="position:relative;min-height:860px;background:#0A0E1A;color:#F5F2EB;overflow:hidden;display:flex;align-items:flex-end">
+<sc-if value="{{ hasMat }}" hint-placeholder-val="{{ false }}"><video class="vid" src="{{ materialsVideo }}" ref="{{ rMatV }}" autoPlay="{{ true }}" muted="{{ true }}" loop="{{ true }}" playsInline="{{ true }}" preload="metadata" aria-hidden="true"></video></sc-if>
+<sc-if value="{{ noMat }}" hint-placeholder-val="{{ true }}">
+<div class="dr" style="position:absolute;inset:0;background:#1E3888 url(/_blob/eb92079ffaa5bccb4a37ea71c982d0f4) center/520px repeat"></div>
+<div ref="{{ rMatPh }}" aria-hidden="true" style="position:absolute;inset:0"></div>
+<div style="position:absolute;right:32px;top:40px;max-width:320px;padding:14px 18px;border-radius:16px;border:1.5px dashed rgba(220,226,243,.55);font:500 11px/1.6 'IBM Plex Mono',monospace;letter-spacing:.08em;color:#DCE2F3">VIDEO SLOT / MATERIALS<br>Spinning machines, yarn production, weaving and knitting, finishing, technical fabric close-ups, testing and inspection.</div>
+</sc-if>
+<div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,14,26,.88) 0%,rgba(10,14,26,.55) 45%,rgba(10,14,26,0) 80%)"></div>
+<div style="position:relative;width:100%;max-width:1360px;margin:0 auto;padding:140px 32px 96px">
+<div class="rv" style="max-width:640px">
+<h2 style="margin:0 0 24px;font:800 clamp(56px,8vw,120px)/0.92 'Archivo',Arial,sans-serif;letter-spacing:-.035em">Beyond the fibre.</h2>
+<p style="margin:0;font-size:20px;line-height:1.6;color:#DCE2F3">Developing materials and textile capabilities for an expanding range of industrial, commercial and specialised applications.</p>
+<div style="margin-top:36px;display:flex;flex-wrap:wrap;gap:10px">
+<span style="padding:10px 18px;border-radius:999px;background:rgba(245,242,235,.12);backdrop-filter:blur(10px);font-size:15px">Yarn and spinning</span>
+<span style="padding:10px 18px;border-radius:999px;background:rgba(245,242,235,.12);backdrop-filter:blur(10px);font-size:15px">Weaving and knitting</span>
+<span style="padding:10px 18px;border-radius:999px;background:rgba(245,242,235,.12);backdrop-filter:blur(10px);font-size:15px">Dyeing and finishing</span>
+<span style="padding:10px 18px;border-radius:999px;background:rgba(245,242,235,.12);backdrop-filter:blur(10px);font-size:15px">Technical textiles</span>
+<span style="padding:10px 18px;border-radius:999px;background:rgba(245,242,235,.12);backdrop-filter:blur(10px);font-size:15px">Material testing</span>
+</div>
+</div>
+</div>
+</section>
+
+<section id="markets" style="max-width:1280px;margin:0 auto;padding:120px 24px">
+<div class="rv" style="max-width:760px">
+<h2 style="margin:0;font:800 clamp(40px,5vw,64px)/1 'Archivo',Arial,sans-serif;letter-spacing:-.025em">Materials for a changing industrial landscape.</h2>
+</div>
+<div style="margin-top:48px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px">
+<div class="rv lift" style="background:#FFFFFF;border-radius:28px;padding:32px 32px 36px"><h3 style="margin:0;font:800 26px/1.1 'Archivo',Arial,sans-serif;letter-spacing:-.01em">Textiles and apparel</h3><p style="margin:14px 0 0;font-size:16px;line-height:1.6;color:#5F5A50">Cotton fibre, yarn and fabric for textile and apparel manufacturers.</p></div>
+<div class="rv lift" style="background:#FFFFFF;border-radius:28px;padding:32px 32px 36px"><h3 style="margin:0;font:800 26px/1.1 'Archivo',Arial,sans-serif;letter-spacing:-.01em">Technical textiles</h3><p style="margin:14px 0 0;font-size:16px;line-height:1.6;color:#5F5A50">Specialised fabrics and performance materials for demanding applications.</p></div>
+<div class="rv lift" style="background:#FFFFFF;border-radius:28px;padding:32px 32px 36px"><h3 style="margin:0;font:800 26px/1.1 'Archivo',Arial,sans-serif;letter-spacing:-.01em">Industrial materials</h3><p style="margin:14px 0 0;font-size:16px;line-height:1.6;color:#5F5A50">Materials and textile products for industrial and commercial use.</p></div>
+<div class="rv lift" style="background:#FFFFFF;border-radius:28px;padding:32px 32px 36px"><h3 style="margin:0;font:800 26px/1.1 'Archivo',Arial,sans-serif;letter-spacing:-.01em">Advanced manufacturing</h3><p style="margin:14px 0 0;font-size:16px;line-height:1.6;color:#5F5A50">Engineered products and specialised manufacturing applications.</p></div>
+</div>
+</section>
+
+<section id="quality" style="background:#E9E4D9">
+<div style="max-width:1280px;margin:0 auto;padding:120px 32px;display:flex;flex-wrap:wrap;gap:72px;align-items:center">
+<div class="rv" style="flex:1 1 460px;min-width:0">
+<h2 style="margin:0 0 20px;font:800 clamp(44px,5.6vw,80px)/0.98 'Archivo',Arial,sans-serif;letter-spacing:-.03em">Every bale has a record.</h2>
+<p style="margin:0 0 32px;font-size:18px;line-height:1.6;color:#3A372F;max-width:520px">Buyers measure length, strength, micronaire, colour, uniformity and contamination. We design for those numbers from the seed onward.</p>
+<div style="display:flex;flex-wrap:wrap;gap:10px">
+<span style="padding:10px 18px;border-radius:999px;background:#F5F2EB;font-size:15px">Seed traceability</span>
+<span style="padding:10px 18px;border-radius:999px;background:#F5F2EB;font-size:15px">Moisture control</span>
+<span style="padding:10px 18px;border-radius:999px;background:#F5F2EB;font-size:15px">Standard baling</span>
+<span style="padding:10px 18px;border-radius:999px;background:#F5F2EB;font-size:15px">Independent lab testing</span>
+</div>
+</div>
+<div style="flex:0 1 420px;min-width:0;perspective:1100px">
+<div class="fl" style="rotate:y -14deg;background:#FFFFFF;border-radius:28px;overflow:hidden;font:400 15px/20px 'IBM Plex Mono',monospace;box-shadow:0 50px 80px -40px rgba(10,14,26,.45)">
+<div style="background:#1E3888;color:#FFFFFF;padding:22px 26px;display:flex;justify-content:space-between;align-items:center"><span style="letter-spacing:.1em;font-size:12px;font-weight:500">TARKIN / LINT BALE</span><img src="/_blob/9c7761ff9b39dfe2b4689c320f96e10b" alt="" style="height:28px;width:auto"></div>
+<div style="padding:24px 26px 22px;display:grid;grid-template-columns:130px minmax(0,1fr);row-gap:16px">
+<span style="color:#5F5A50;font-size:12px;letter-spacing:.08em">LOT</span><span>TK-26-0412</span>
+<span style="color:#5F5A50;font-size:12px;letter-spacing:.08em">ORIGIN</span><span>Funtua, Katsina</span>
+<span style="color:#5F5A50;font-size:12px;letter-spacing:.08em">MICRONAIRE</span><span>[value]</span>
+<span style="color:#5F5A50;font-size:12px;letter-spacing:.08em">UHML</span><span>[value] mm</span>
+<span style="color:#5F5A50;font-size:12px;letter-spacing:.08em">STATUS</span><span style="color:#2E6B3F">● Graded, recorded</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section aria-label="Manufacturing" style="position:relative;min-height:860px;background:#0A0E1A;color:#F5F2EB;overflow:hidden;display:flex;align-items:flex-end">
+<sc-if value="{{ hasMfg }}" hint-placeholder-val="{{ false }}"><video class="vid" src="{{ manufacturingVideo }}" ref="{{ rMfgV }}" autoPlay="{{ true }}" muted="{{ true }}" loop="{{ true }}" playsInline="{{ true }}" preload="metadata" aria-hidden="true"></video></sc-if>
+<sc-if value="{{ noMfg }}" hint-placeholder-val="{{ true }}">
+<div class="dr" style="position:absolute;inset:0;background:#0A0E1A url(/_blob/81fc2e5a9abd53ac2f719b93baaebc59) left center/cover no-repeat"></div>
+<div ref="{{ rMfgPh }}" aria-hidden="true" style="position:absolute;inset:0"></div>
+<div style="position:absolute;left:32px;top:40px;max-width:320px;padding:14px 18px;border-radius:16px;border:1.5px dashed rgba(185,198,242,.5);font:500 11px/1.6 'IBM Plex Mono',monospace;letter-spacing:.08em;color:#B9C6F2">VIDEO SLOT / MANUFACTURING<br>Advanced equipment, automated lines, industrial machinery, technical textiles, precision work, finished material products.</div>
+</sc-if>
+<div style="position:absolute;inset:0;background:linear-gradient(270deg,rgba(10,14,26,.88) 0%,rgba(10,14,26,.55) 45%,rgba(10,14,26,0) 80%)"></div>
+<div style="position:relative;width:100%;max-width:1360px;margin:0 auto;padding:140px 32px 96px;display:flex;justify-content:flex-end">
+<div class="rv" style="max-width:640px">
+<h2 style="margin:0 0 24px;font:800 clamp(48px,6.4vw,96px)/0.94 'Archivo',Arial,sans-serif;letter-spacing:-.035em">Building what comes next.</h2>
+<p style="margin:0 0 16px;font-size:20px;line-height:1.6;color:#DCE2F3">The future of manufacturing depends on the ability to develop, produce and control the materials industries rely on.</p>
+<p style="margin:0;font-size:20px;line-height:1.6;color:#DCE2F3">Tarkin is building toward that future: starting with cotton, and expanding into advanced textile and materials manufacturing.</p>
+</div>
+</div>
+</section>
+
+<section id="origin" style="max-width:1280px;margin:0 auto;padding:120px 24px;display:flex;flex-wrap:wrap;gap:56px;align-items:center">
+<div class="rv" style="flex:1 1 440px;min-width:0">
+<h2 style="margin:0 0 20px;font:800 clamp(40px,5vw,64px)/1 'Archivo',Arial,sans-serif;letter-spacing:-.025em">Northern Nigeria. A foundation for industrial development.</h2>
+<p style="margin:0 0 14px;font-size:18px;line-height:1.6;color:#5F5A50">Northern Nigeria has a long history of cotton growing and textile manufacturing.</p>
+<p style="margin:0;font-size:18px;line-height:1.6;color:#5F5A50">Tarkin builds on that foundation, connecting agricultural resources with modern processing, materials technology and manufacturing.</p>
+</div>
+<div class="rv" style="flex:1 1 460px;min-width:0;display:flex;flex-wrap:wrap;gap:14px;justify-content:center">
+<div class="lift" style="background:#1E3888;color:#FFFFFF;border-radius:28px;padding:26px 30px;flex:1 1 200px"><div style="font:800 30px 'Archivo',Arial,sans-serif">Nassarawa</div></div>
+<div class="lift" style="background:#1E3888;color:#FFFFFF;border-radius:28px;padding:26px 30px;flex:1 1 200px"><div style="font:800 30px 'Archivo',Arial,sans-serif">Kano</div></div>
+<div class="lift" style="background:#1E3888;color:#FFFFFF;border-radius:28px;padding:26px 30px;flex:1 1 200px"><div style="font:800 30px 'Archivo',Arial,sans-serif">Kaduna</div></div>
+
+
+
+</div>
+</section>
+
+<section id="partnerships" style="padding:0 16px">
+<div class="rv" style="position:relative;background:#1E3888;color:#FFFFFF;border-radius:48px;overflow:hidden">
+<div ref="{{ rField }}" aria-hidden="true" style="position:absolute;inset:0"></div>
+<div style="position:relative;max-width:1280px;margin:0 auto;padding:128px 32px">
+<p style="margin:0;font:800 clamp(56px,8vw,120px)/0.92 'Archivo',Arial,sans-serif;letter-spacing:-.035em">Build with Tarkin.</p>
+<p style="margin:28px 0 0;font-size:20px;line-height:1.6;max-width:600px;color:#DCE2F3">We are forming partnerships across agricultural production, materials processing, technology, manufacturing and international trade.</p>
+<a class="btn" href="#contact" style="display:inline-block;margin-top:36px;background:#F5F2EB;color:#0A0E1A;text-decoration:none;font-weight:600;padding:18px 28px;border-radius:999px">Start a conversation</a>
+</div>
+</div>
+</section>
+
+<section id="contact" style="max-width:1280px;margin:0 auto;padding:120px 24px;display:flex;flex-wrap:wrap;gap:56px;align-items:flex-start">
+<div class="rv" style="flex:1 1 440px;min-width:0">
+<h2 style="margin:0;font:800 clamp(44px,5.6vw,80px)/0.98 'Archivo',Arial,sans-serif;letter-spacing:-.03em">Let's build the next generation of industry.</h2>
+</div>
+<div class="rv" style="flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:10px">
+<a class="btn" href="mailto:[EMAIL]" style="display:flex;justify-content:space-between;align-items:center;background:#FFFFFF;color:#0A0E1A;text-decoration:none;border-radius:999px;padding:20px 28px;font:600 18px 'IBM Plex Sans',Arial,sans-serif">Commercial enquiries<span style="font-family:'IBM Plex Mono',monospace;color:#1E3888">→</span></a>
+<a class="btn" href="mailto:[EMAIL]" style="display:flex;justify-content:space-between;align-items:center;background:#FFFFFF;color:#0A0E1A;text-decoration:none;border-radius:999px;padding:20px 28px;font:600 18px 'IBM Plex Sans',Arial,sans-serif">Supply and procurement<span style="font-family:'IBM Plex Mono',monospace;color:#1E3888">→</span></a>
+<a class="btn" href="mailto:[EMAIL]" style="display:flex;justify-content:space-between;align-items:center;background:#FFFFFF;color:#0A0E1A;text-decoration:none;border-radius:999px;padding:20px 28px;font:600 18px 'IBM Plex Sans',Arial,sans-serif">Technology and manufacturing partnerships<span style="font-family:'IBM Plex Mono',monospace;color:#1E3888">→</span></a>
+<a class="btn" href="mailto:[EMAIL]" style="display:flex;justify-content:space-between;align-items:center;background:#FFFFFF;color:#0A0E1A;text-decoration:none;border-radius:999px;padding:20px 28px;font:600 18px 'IBM Plex Sans',Arial,sans-serif">International trade<span style="font-family:'IBM Plex Mono',monospace;color:#1E3888">→</span></a>
+<a class="btn" href="mailto:[EMAIL]" style="display:flex;justify-content:space-between;align-items:center;background:#1E3888;color:#FFFFFF;text-decoration:none;border-radius:999px;padding:20px 28px;font:600 18px 'IBM Plex Sans',Arial,sans-serif">Strategic partnerships<span style="font-family:'IBM Plex Mono',monospace">→</span></a>
+</div>
+</section>
+
+<footer style="background:#0A0E1A;color:#A6ABBA;border-radius:48px 48px 0 0">
+<div style="max-width:1280px;margin:0 auto;padding:72px 32px 44px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:40px;align-items:flex-end">
+<div><img src="/_blob/19225810f80e595c855588d083735c47" alt="Tarkin" style="height:44px;width:auto"><p style="margin:24px 0 0;font:800 28px/1.15 'Archivo',Arial,sans-serif;color:#F5F2EB;max-width:420px">Agriculture. Materials. Manufacturing.</p></div>
+<div style="font:400 13px/1.8 'IBM Plex Mono',monospace;letter-spacing:.04em;text-align:right">A Ladja and Partners company<br>[ADDRESS] · [EMAIL] · [PHONE]<br>© 2026 Tarkin</div>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"heroVideo":{"editor":"text","default":"","section":"Video"},"materialsVideo":{"editor":"text","default":"","section":"Video"},"manufacturingVideo":{"editor":"text","default":"","section":"Video"},"$preview":{"width":1440,"height":7300}}'>
+class Component extends DCLogic {
+  componentDidMount() { this.boot(); }
+  componentDidUpdate() { this.boot(); }
+  componentWillUnmount() { clearTimeout(this.timer); (this.anims || []).forEach(function (a) { a.destroy(); }); }
+  boot() {
+    var self = this;
+    if (!window.lottie) { clearTimeout(this.timer); this.timer = setTimeout(function () { self.boot(); }, 120); return; }
+    var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    ['heroV', 'matV', 'mfgV'].forEach(function (k) {
+      var v = self.els && self.els[k];
+      if (!v || v.dataset.on) return;
+      v.dataset.on = '1'; v.muted = true; v.defaultMuted = true;
+      if (still) { v.removeAttribute('autoplay'); v.pause(); } else { var pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); }
+    });
+    var list = [
+      ['heroPh', '342c0775626f5044e4c0e71c2f43c8cd', true],
+      ['matPh', '33403a360477dc8d5da2b73ea3e84c6f', true],
+      ['mfgPh', '342c0775626f5044e4c0e71c2f43c8cd', true],
+      ['boll', '34dede85d499c413ba20d8fcd125b2fd', true],
+      ['line', '15e69c516297d2a8cf7ea1c62b60f9cb', true],
+      ['mark', '281ed752a146528507967f8fbeec2f4f', false],
+      ['stages', 'e0271f55edabd6d5fb2c22ab28a713e1', true],
+      ['field', '33403a360477dc8d5da2b73ea3e84c6f', true]
+    ];
+    this.anims = this.anims || [];
+    list.forEach(function (it) {
+      var el = self.els && self.els[it[0]];
+      if (!el || el.childNodes.length) return;
+      var fill = /Ph$|field/.test(it[0]);
+      var a = window.lottie.loadAnimation({ container: el, renderer: 'svg', loop: it[2], autoplay: !still, path: '/_blob/' + it[1], rendererSettings: { preserveAspectRatio: fill ? 'xMidYMid slice' : 'xMidYMid meet' } });
+      if (still) a.addEventListener('DOMLoaded', function () { a.goToAndStop(a.totalFrames - 1, true); });
+      self.anims.push(a);
+    });
+  }
+  renderVals() {
+    var self = this;
+    if (!this.els) {
+      this.els = {};
+      this.cb = {};
+      ['heroPh', 'matPh', 'mfgPh', 'boll', 'line', 'mark', 'stages', 'field', 'heroV', 'matV', 'mfgV'].forEach(function (k) { self.cb[k] = function (el) { self.els[k] = el; }; });
+    }
+    var p = this.props;
+    var hv = (p.heroVideo || '').trim(), mv = (p.materialsVideo || '').trim(), fv = (p.manufacturingVideo || '').trim();
+    return {
+      heroVideo: hv, materialsVideo: mv, manufacturingVideo: fv,
+      hasHero: !!hv, noHero: !hv, hasMat: !!mv, noMat: !mv, hasMfg: !!fv, noMfg: !fv,
+      rHeroV: this.cb.heroV, rMatV: this.cb.matV, rMfgV: this.cb.mfgV,
+      rHeroPh: this.cb.heroPh, rMatPh: this.cb.matPh, rMfgPh: this.cb.mfgPh,
+      rBoll: this.cb.boll, rLine: this.cb.line, rMark: this.cb.mark, rStages: this.cb.stages, rField: this.cb.field
+    };
+  }
+}
+</script>
+</body>
+</html>

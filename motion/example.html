@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Tarkin Lottie preview</title>
+<script src="lottie_light.min.js"></script>
+<style>body{margin:0;font-family:system-ui;background:#F5F2EB;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px;padding:16px}
+figure{margin:0;border-radius:24px;padding:16px;background:#fff}figure.d{background:#0A0E1A;color:#F5F2EB}figure.i{background:#1E3888;color:#fff}
+.a{height:260px}figcaption{font:12px ui-monospace,monospace;letter-spacing:.06em;margin-top:8px}</style></head>
+<body>
+<figure><div class="a" data-f="tarkin-mark-reveal-indigo.json"></div><figcaption>MARK REVEAL / INDIGO</figcaption></figure>
+<figure class="d"><div class="a" data-f="tarkin-mark-reveal-duo.json"></div><figcaption>MARK REVEAL / DUO ON NIGHT</figcaption></figure>
+<figure class="i"><div class="a" data-f="tarkin-mark-reveal-white.json"></div><figcaption>MARK REVEAL / WHITE ON INDIGO</figcaption></figure>
+<figure><div class="a" data-f="tarkin-boll-bloom.json" data-loop="1"></div><figcaption>BOLL BLOOM</figcaption></figure>
+<figure><div class="a" data-f="tarkin-spindle-line-indigo.json" data-loop="1"></div><figcaption>SPINDLE LINE</figcaption></figure>
+<figure><div class="a" data-f="tarkin-stage-progress.json" data-loop="1"></div><figcaption>STAGE PROGRESS</figcaption></figure>
+<figure class="i"><div class="a" data-f="tarkin-field-sway-on-indigo.json" data-loop="1"></div><figcaption>FIELD SWAY / ON INDIGO</figcaption></figure>
+<figure class="d"><div class="a" data-f="tarkin-field-sway-on-night.json" data-loop="1"></div><figcaption>FIELD SWAY / ON NIGHT</figcaption></figure>
+<script>document.querySelectorAll('[data-f]').forEach(function(el){lottie.loadAnimation({container:el,renderer:'svg',loop:!!el.dataset.loop,autoplay:true,path:'lottie/'+el.dataset.f});});</script>
+</body></html>

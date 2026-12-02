@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Business card back</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400&display=swap" rel="stylesheet">
+<style>body{margin:0}</style>
+</helmet>
+<div style="width:1050px;height:600px;box-sizing:border-box;padding:72px 80px;display:flex;flex-direction:column;justify-content:space-between;background:#F5F2EB;color:#0A0E1A;font-family:'IBM Plex Sans',Arial,sans-serif">
+<div style="display:flex;justify-content:space-between;align-items:flex-start">
+<div>
+<div style="font:800 52px/1 'Archivo',Arial,sans-serif;letter-spacing:-.02em">[Full Name]</div>
+<div style="margin-top:14px;font-size:26px;color:#5F5A50">[Role], Agriculture and Sourcing</div>
+</div>
+<img src="/_blob/b9147e0f0463bfab86ce74535e9563cf" alt="Tarkin" style="height:96px;width:auto">
+</div>
+<div>
+<div style="display:flex;align-items:center;gap:0;margin-bottom:28px;color:#1E3888"><span style="width:14px;height:14px;border:3px solid currentColor;transform:rotate(45deg);box-sizing:border-box;flex:none"></span><span style="flex:1;height:8px;border-top:2px solid currentColor;border-bottom:2px solid currentColor;box-sizing:border-box"></span><span style="width:14px;height:14px;border:3px solid currentColor;transform:rotate(45deg);box-sizing:border-box;flex:none"></span></div>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 48px;font:400 22px/1.3 'IBM Plex Mono',monospace">
+<span><span style="color:#5F5A50">T </span>[+234 000 000 0000]</span>
+<span><span style="color:#5F5A50">E </span>[name]@[domain]</span>
+<span><span style="color:#5F5A50">A </span>[Street], [City]</span>
+<span><span style="color:#5F5A50">W </span>[domain]</span>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1050,"height":600}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,173 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "Bale-Tag.dc.html": {
+      "h": 900,
+      "page": "print",
+      "title": "Bale tag",
+      "w": 600,
+      "x": 874,
+      "y": 720
+    },
+    "Card-Back.dc.html": {
+      "h": 600,
+      "page": "print",
+      "title": "Business card / Back",
+      "w": 1050,
+      "x": 1130,
+      "y": 0
+    },
+    "Card-Front.dc.html": {
+      "h": 600,
+      "page": "print",
+      "title": "Business card / Front",
+      "w": 1050,
+      "x": 0,
+      "y": 0
+    },
+    "Letterhead.dc.html": {
+      "h": 1123,
+      "page": "print",
+      "paper": "a4",
+      "title": "Letterhead / A4",
+      "w": 794,
+      "x": 0,
+      "y": 720
+    },
+    "LinkedIn-Banner.dc.html": {
+      "h": 396,
+      "page": "social",
+      "title": "LinkedIn cover",
+      "w": 1584,
+      "x": 0,
+      "y": 1550
+    },
+    "Home-Black.dc.html": {
+      "expand": "fill",
+      "h": 7200,
+      "is_interactive": true,
+      "page": "web",
+      "title": "Website / Homepage, black",
+      "w": 1440,
+      "x": 1560,
+      "y": 0
+    },
+    "Main.dc.html": {
+      "expand": "fill",
+      "h": 7300,
+      "is_interactive": true,
+      "page": "web",
+      "title": "Website / Homepage",
+      "w": 1440,
+      "x": 0,
+      "y": 0
+    },
+    "Social-Field.dc.html": {
+      "h": 1350,
+      "page": "social",
+      "title": "Post / Field",
+      "w": 1080,
+      "x": 3480,
+      "y": 0
+    },
+    "Social-Proof.dc.html": {
+      "h": 1080,
+      "page": "social",
+      "title": "Post / Proof",
+      "w": 1080,
+      "x": 1160,
+      "y": 0
+    },
+    "Social-Stages.dc.html": {
+      "h": 1350,
+      "page": "social",
+      "title": "Post / Stages",
+      "w": 1080,
+      "x": 2320,
+      "y": 0
+    },
+    "Social-Statement.dc.html": {
+      "h": 1080,
+      "page": "social",
+      "title": "Post / Statement",
+      "w": 1080,
+      "x": 0,
+      "y": 0
+    },
+    "Story.dc.html": {
+      "h": 1920,
+      "page": "social",
+      "title": "Story / 9:16",
+      "w": 1080,
+      "x": 4640,
+      "y": 0
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-12-02T16:23:41Z",
+    "v": 1
+  },
+  "designSystems": [
+    {
+      "artifact": "https://claude.ai/artifact/EQ4rep5uvycZAKfAzbcAiC",
+      "copiedAt": "2026-12-02T16:23:41Z",
+      "namespace": "tarkin",
+      "title": "Tarkin",
+      "version": null
+    }
+  ],
+  "launch": {
+    "page": "web",
+    "view": "canvas"
+  },
+  "notes": {
+    "t_print": {
+      "kind": "title1",
+      "maxW": 2180,
+      "page": "print",
+      "text": "Print and product",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    },
+    "t_social": {
+      "kind": "title1",
+      "maxW": 5720,
+      "page": "social",
+      "text": "Social: four post templates, story, LinkedIn cover",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    }
+  },
+  "order": [
+    "Main.dc.html",
+    "Home-Black.dc.html",
+    "Social-Statement.dc.html",
+    "Social-Proof.dc.html",
+    "Social-Stages.dc.html",
+    "Social-Field.dc.html",
+    "Story.dc.html",
+    "LinkedIn-Banner.dc.html",
+    "Card-Front.dc.html",
+    "Card-Back.dc.html",
+    "Letterhead.dc.html",
+    "Bale-Tag.dc.html"
+  ],
+  "pages": [
+    {
+      "id": "web",
+      "name": "Website"
+    },
+    {
+      "id": "social",
+      "name": "Social media"
+    },
+    {
+      "id": "print",
+      "name": "Print and product"
+    }
+  ],
+  "title": "Tarkin Brand Applications"
+}

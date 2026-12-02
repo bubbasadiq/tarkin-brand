@@ -1,0 +1,53 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tarkin</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&family=IBM+Plex+Sans:wght@400&display=swap" rel="stylesheet">
+<style>
+  html,body{margin:0;height:100%;}
+  body{background:var(--surface);color:var(--ink);font-family:var(--font-sans);overflow:hidden;}
+  .cover{position:relative;height:288px;overflow:hidden;}
+  .art{position:absolute;top:0;left:480px;width:480px;height:288px;overflow:hidden;}
+  .art svg{display:block;width:480px;height:288px;}
+  .brand{fill:var(--indigo);}
+  .deep{fill:var(--ink);}
+  .tint{fill:var(--indigo-tint);}
+  .ochre{fill:var(--ochre);}
+  .rail{fill:none;stroke:var(--surface);stroke-width:3;}
+  .node{fill:none;stroke:var(--surface);stroke-width:4;}
+  .node.solid{fill:var(--ochre);stroke:var(--ochre);}
+  .blk{rx:var(--radius-0);}
+  .words{position:absolute;left:var(--space-8);bottom:var(--space-8);max-width:440px;}
+  .name{margin:0;font-family:var(--font-display);font-size:120px;line-height:.9;font-weight:800;letter-spacing:-.03em;color:var(--ink);}
+  .tag{margin:var(--space-3) 0 0 6px;font-size:14px;line-height:20px;color:var(--ink-muted);}
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 480 288" width="480" height="288">
+<!--
+  blocks      indigo 192x256 slab bled off the top (the brand colour, largest) . ink 160x192 . indigo-tint 96x128 bled off the right . ochre 32x32 node, once  (about 30% of 960x288)
+  arrangement one tall indigo slab with satellites stepping down to the right, bottoms on one line space-8 above the edge, gutters space-4
+  pattern     a literal motif, the Spindle: the mark's double rail runs flat through every block with an outline node at each block edge; README "everything is connected along one line, and every stage is measured"
+  scales      sides in space-4 / space-8 multiples; gutters space-4; rail gap space-2; corners radius-0 (Tarkin is square)
+-->
+<rect class="brand blk" x="16" y="-8" width="192" height="264"/>
+<rect class="deep blk" x="224" y="64" width="160" height="192"/>
+<rect class="tint blk" x="400" y="128" width="96" height="128"/>
+<line class="rail" x1="0" y1="156" x2="480" y2="156"/>
+<line class="rail" x1="0" y1="164" x2="480" y2="164"/>
+<rect class="node" x="104" y="152" width="16" height="16" transform="rotate(45 112 160)"/>
+<rect class="node" x="296" y="152" width="16" height="16" transform="rotate(45 304 160)"/>
+<rect class="node solid" x="432" y="144" width="32" height="32" transform="rotate(45 448 160)"/>
+</svg>
+</div>
+<div class="words">
+<h1 class="name">Tarkin</h1>
+<p class="tag">Agriculture. Materials. Manufacturing.</p>
+</div>
+</div>
+</body>
+</html>
