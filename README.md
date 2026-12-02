@@ -8,7 +8,7 @@ Brand system, website and media assets for Tarkin, the cotton-led industrial mat
 
 | Folder | Contents |
 | --- | --- |
-| `website/` | The homepage as a standalone static site (black, video-first). Open `website/index.html` through any web server; all assets are local except Google Fonts. |
+| `index.html`, `assets/` | The live website at www.tarkin.africa (black, video-first). GitHub Pages publishes the root of `main`; every push to `main` updates the site. `CNAME`, `robots.txt` and `sitemap.xml` sit beside it. |
 | `design-system/` | The brand book (`README.md`), design tokens (`tokens.json`), component patterns and asset notes. Start here for any new design. |
 | `brand/logos/` | Vector logo files traced from the master logo: horizontal and stacked lockups, mark, wordmark, avatars, in every colour version, plus 2000px PNGs and the original. |
 | `brand/devices/` | Shapes and patterns taken from the mark: bract, node, spindle, field pattern, cropped supergraphics. |
@@ -27,7 +27,6 @@ Brand system, website and media assets for Tarkin, the cotton-led industrial mat
 ## Run the website locally
 
 ```bash
-cd website
 python3 -m http.server 8000
 # open http://localhost:8000
 ```
